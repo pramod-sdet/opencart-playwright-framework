@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# Playwright reports
+playwright-report/
+test-results/
+reports/
+allure-results/
+blob-report/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# macOS files
+.DS_Store
+
+# VS Code settings (optional)
+.vscode/git status
