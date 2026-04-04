@@ -2,16 +2,16 @@
 
     {
         "testName":"Valid Login",
-        "email": "pavanol@abc.com",
-        "password": "test@123",
+        "email": "pramodpardeshi44@gmail.com",
+        "password": "adminW@123",
         "expected": "Login Successful"
     },
 
 
     {
         "testName":"Invalid Login",
-        "email": "testuser@example.com",
-        "password": "Test@123",
+        "email": "pramodpardeshi44@gmail.com",
+        "password": "adminW@124",
         "expected": "Login Failure"
     }
 ]
